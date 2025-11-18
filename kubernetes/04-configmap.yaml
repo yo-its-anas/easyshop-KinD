@@ -5,9 +5,8 @@ metadata:
   namespace: easyshop
 data:
   MONGODB_URI: "mongodb://mongodb-0.mongodb-service.easyshop.svc.cluster.local:27017/easyshop"
-  REDIS_URI: "redis://easyshop-redis.easyshop.svc.cluster.local:6379"
   NODE_ENV: "production"
-  NEXT_PUBLIC_API_URL: "https://easyshop.letsdeployit.com/api" 
-  NEXTAUTH_URL: "https://easyshop.letsdeployit.com"  
-  NEXTAUTH_SECRET: "HmaFjYZ2jbUK7Ef+wZrBiJei4ZNGBAJ5IdiOGAyQegw="
-  JWT_SECRET: "e5e425764a34a2117ec2028bd53d6f1388e7b90aeae9fa7735f2469ea3a6cc8c"
+  NEXT_PUBLIC_API_URL: "http://54.147.0.255/api" 
+  NEXTAUTH_URL: "http://54.147.0.255"  
+  NEXTAUTH_SECRET: "PMFTxE8XIDfyySu6yacOW47SVn54MYYUR5Fv+04a8T0="
+  JWT_SECRET: "f82e613cba7eea2af703284a432292dd80bdc155e909017289a99781483e29c3"

@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: mongodb
-        image: mongo:6.0
+        image: mongo:latest
         ports:
         - containerPort: 27017
           name: mongodb
@@ -31,11 +31,10 @@ spec:
             memory: "512Mi"
             cpu: "500m"
   volumeClaimTemplates:
-  - metadata:
-      name: mongodb-data
-    spec:
-      accessModes: [ "ReadWriteOnce" ]
-      storageClassName: "gp2"
-      resources:
-        requests:
-          storage: 5Gi
+   - metadata:
+       name: mongodb-data
+     spec:
+       accessModes: ["ReadWriteOnce"]
+       resources:
+         requests:
+           storage: 1Gi
